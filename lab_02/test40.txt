@@ -1,0 +1,39 @@
+Kulikov Marvel Grove 693 2 0 1
+Gromov Twilight Flame 462 1 1
+Kiselev Daybreak Alliance 467 0 Oceanography 1 1526
+Zajcev Harmony Archive 618 1 1
+Kovalev Nightfall Vector 618 0 Programming 1 1508
+Sergeev Velocity Top 851 1 1
+Dmitriev Harmony Crystal 473 0 Aerospace 1 1520
+Yakovlev Ethereal Hydra 508 0 Programming 0 1526
+Konovalov Pinnacle Field 806 2 6 0
+Sorokin Dynamo Paradigm 433 1 1
+Romanov Avalon Park 461 1 2
+Kiselev Wonder Flame 186 1 1
+Gavrilov Genesis Alliance 897 1 1
+Kozlov Colossus Museum 876 2 6 1
+Zhuravlev Utopia Beacon 583 0 Biotechnology 1 1807
+Savin Acme Galaxy 249 0 Medicine 0 1617
+Popov Kraken Center 458 1 1
+Moskov Specter Concept 855 2 0 0
+Voronin Hydra Theatre 657 2 12 0
+Sergeev Genesis Lake 79 0 Geology 0 2012
+Trofimov Majesty Radiance 626 1 0
+Gorbunov Pulsar Aspect 427 2 6 1
+Davydov Dragon Nebula 478 1 1
+Pavlov Radiance Fund 312 0 Engineering 0 1712
+Zhukov Vortex Summit 233 2 12 0
+Petrov Glow Kraken 304 0 Physics 1 1956
+Baranov Summit Lighthouse 256 2 6 1
+Trofimov Zenith Archive 525 2 12 1
+Solovev Brilliance Galaxy 193 1 1
+Zaharov Catalyst Base 659 1 2
+Orlov Infinity Well 559 0 Chemistry 1 1988
+Petrov Wonder Radiance 390 2 6 1
+Kostin Acme Star 763 0 Geology 0 1561
+Fomin Leviathan Alliance 239 0 Biology 0 1658
+Lapin Torch Planet 520 0 Construction 0 1562
+Vinogradov Colossus Mountain 373 0 Agriculture 0 1693
+Makarov Harmony Vector 442 0 Energy 0 1671
+Zajcev Serenity Concept 357 2 16 1
+Sokolov Grandeur Archive 567 2 6 1

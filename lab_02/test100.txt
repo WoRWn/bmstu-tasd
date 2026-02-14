@@ -1,0 +1,100 @@
+Chernykh Phenomenon Stream 324 2 6 0
+Alekseev Avalon Alliance 837 0 Biology 0 1861
+Vlasov Nova Fountain 888 1 1
+Kozlov Elysium University 211 2 16 1
+Polyakov Flicker Apex 502 2 12 1
+Ivanov Quantum Rocket 586 1 1
+Moskov Eden Alliance 782 2 12 0
+Isaev Harmony Spring 829 1 0
+Andreev Ghost Phoenix 596 2 0 0
+Petrov Nova Ocean 583 2 6 1
+Alekseev Puzzle Sapphire 871 0 Biotechnology 1 1636
+Nikiforov Peak River 336 2 6 1
+Loginov Spark Cave 593 1 2
+Sokolov Splendor Top 418 2 0 0
+Bykov Sunrise Forest 408 0 Physics 1 1576
+Belov Wraith Peak 456 1 2
+Kozlov Avalon Satellite 172 1 0
+Kalashnikov Infinity Summit 673 2 0 0
+Smirnov Universe Gallery 491 1 2
+Fedorov Nova Forest 362 0 Oceanography 0 1577
+Parshin Basilisk Radiance 428 2 16 1
+Baranov Sunrise Pinnacle 471 2 12 0
+Andreev Cipher Dragon 868 2 16 0
+Borisov Dawn Theatre 545 2 0 0
+Samsonov Spark Moon 109 2 12 1
+Volkov Leviathan Studio 568 2 6 1
+Sergeev Miracle Horizon 450 0 Chemistry 1 1936
+Isaev Avalon Vector 86 2 0 0
+Nikitin Wyvern Mountain 405 0 Construction 1 2000
+Romanov Kraken Sapphire 305 0 Chemistry 0 1785
+Frolov Flame Galaxy 301 1 0
+Trofimov Riddle Progress 150 1 2
+Markov Zenith Science 572 0 Robotics 0 1898
+Mihajlov Supernova Glow 399 2 0 1
+Markov Vertex Pearl 839 0 Physics 1 1519
+Trofimov Utopia Crystal 807 0 Meteorology 1 1778
+Kozlov Shadow Quartz 886 1 1
+Karpov Summit Meadow 156 1 2
+Sergeev Eclipse Pegasus 809 2 12 1
+Savin Leviathan Lighthouse 156 0 Meteorology 0 2000
+Makarov Splendor Foundation 767 1 0
+Chernykh Cosmos Moon 68 0 Physics 1 1837
+Nikitin Asteroid Meadow 247 2 6 0
+Sorokin Universe Garden 269 2 6 1
+Kozlov Vortex Radiance 562 1 1
+Borisov Nexus Ocean 788 1 2
+Efremov Dragon Sea 538 1 1
+Korolev Torch Pegasus 365 2 0 0
+Lapin Horizon Zenith 254 2 12 0
+Zhukov Twilight Satellite 271 1 1
+Borisov Blaze Torch 656 1 2
+Ryabov Summit Peak 236 2 16 1
+Alekseev Infinity Star 364 2 0 0
+Gavrilov Specter Institute 284 1 1
+Vasilev Grandeur Formula 247 2 0 0
+Solovev Luminous Spring 837 0 Aerospace 1 1968
+Sergeev Wyvern Top 318 0 Mathematics 0 1791
+Sobolev Colossus Park 756 1 1
+Samsonov Quantum Crown 483 0 Medicine 0 1839
+Ivanov Mystery Dragon 552 1 1
+Nazarov Miracle Phoenix 418 2 16 0
+Parshin Glimmer Comet 819 1 1
+Alekseev Colossus Mountain 507 1 2
+Sorokin Momentum Museum 376 0 Chemistry 1 1728
+Maksimov Wraith Opal 257 2 6 0
+Sokolov Basilisk Library 889 0 Biotechnology 1 1701
+Egorov Epitome Moon 379 0 Automotive 0 1645
+Krylov Synergy Society 603 1 1
+Lebedev Pinnacle Crown 668 1 2
+Kalashnikov Sunrise Sea 81 2 0 0
+Yakovlev Daybreak Sun 331 0 Robotics 0 1673
+Sorokin Splendor Bay 168 2 6 1
+Gorbunov Splendor Theatre 521 2 0 1
+Samsonov Daybreak Archive 896 2 6 1
+Timofeev Quintessence Formula 642 0 Robotics 0 1740
+Petrov Velocity Galaxy 661 2 0 0
+Sergeev Catalyst Height 687 0 Oceanography 0 1583
+Romanov Colossus Valley 204 0 Biotechnology 1 1823
+Kostin Echo Orbit 599 1 1
+Lebedev Ember Garden 448 2 16 0
+Potapov Blaze Grove 554 1 1
+Zuev Sunset Dragon 797 2 12 1
+Belov Wyvern Meadow 662 0 Aerospace 1 1800
+Fetisov Odyssey Phoenix 238 1 1
+Ivanov Shadow Garden 567 2 12 0
+Afanasev Shimmer Meadow 792 2 6 0
+Filippov Murmur Mountain 727 2 0 0
+Komarov Titan Summit 429 0 Geology 1 1933
+Gusev Apex Science 383 1 2
+Moskov Quasar Orbit 313 0 Agriculture 0 1591
+Novikov Titan Base 592 1 1
+Lapin Mystery Vector 450 0 Telecommunications 0 1560
+Sokolov Cerberus Emerald 730 2 16 1
+Volkov Harmony Pegasus 645 2 16 1
+Andreev Quintessence Rocket 697 2 12 0
+Semenov Dynamo Concept 355 0 Nanotechnology 1 1537
+Sidorov Peak Lake 344 1 0
+Parshin Starlight Unicorn 323 0 Construction 0 1836
+Voronin Synergy Club 402 2 12 0
+Panov Blaze Cliff 859 0 Energy 1 1611

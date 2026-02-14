@@ -1,0 +1,21 @@
+#ifndef DEFINES_H
+#define DEFINES_H
+
+#define MAX_LEN 1000
+
+#define VALUES 100
+
+typedef enum
+{
+    OK,
+    INVALID_MENU_COMMAND,
+    STACK_OVERFLOW_ERR,
+    INVALID_ELEM,
+    EMPTY_STACK_ERR,
+    INVALID_STACK_MENU_COMMAND,
+    INVALID_ELEMS_CNT,
+    MERGED_STACK_OVERFLOW_ERR,
+    ALLOC_STACK_ERR
+} exit_t;
+
+#endif

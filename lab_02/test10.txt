@@ -1,0 +1,10 @@
+Alekseev Genesis Doctrine 657 2 0 1
+Zhukov Wyvern Field 738 2 6 0
+Egorov Echo Vertex 383 1 1
+Maksimov Moonlight Cliff 131 0 Aerospace 1 1550
+Zajcev Genesis Lamp 571 2 16 1
+Egorov Moonlight Horizon 674 0 Biology 1 1603
+Novikov Universe Gallery 473 2 12 1
+Zuev Ghost Glow 571 1 0
+Kovalev Riddle Center 778 2 6 1
+Markov Synergy Doctrine 517 0 Oceanography 0 1875
